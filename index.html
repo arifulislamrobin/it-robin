@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08111f">
+<meta name="description" content="Md. Ariful Islam — IT Operations Specialist with 8+ years of enterprise IT, service management, infrastructure, Microsoft platforms, networking and security operations experience.">
+<title>Md. Ariful Islam | IT Operations & Infrastructure</title>
+<style>
+:root{
+ --bg:#07111f;--bg2:#0a1728;--panel:#0e1d30;--panel2:#12243a;--panel3:#172c45;
+ --text:#e8f0fa;--muted:#9aacc2;--dim:#6e839c;--line:#203751;
+ --cyan:#39c5e8;--green:#54d6a0;--amber:#f2bd65;--blue:#6ea8ff;
+ --shadow:0 18px 50px rgba(0,0,0,.24);--radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(31,103,142,.16),transparent 32%),var(--bg);color:var(--text);font:15px/1.7 Inter,Segoe UI,Arial,sans-serif}
+a{color:var(--cyan);text-decoration:none}a:hover{color:#8deaff}
+button{font:inherit}
+.shell{width:min(1240px,94%);margin:auto}
+.topbar{height:34px;border-bottom:1px solid var(--line);background:#050c16;color:var(--dim);font:11px/1.2 Consolas,monospace;letter-spacing:.04em}
+.topbar .shell{height:100%;display:flex;align-items:center;justify-content:space-between}
+.live{color:var(--green)}.live:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;box-shadow:0 0 10px var(--green)}
+header{position:sticky;top:0;z-index:20;background:rgba(7,17,31,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);font-weight:800;letter-spacing:.04em}
+.brand-mark{width:34px;height:34px;border:1px solid #2a7894;border-radius:9px;display:grid;place-items:center;color:var(--cyan);font:700 14px Consolas,monospace;background:linear-gradient(145deg,#12334a,#0c1a2a)}
+.navlinks{display:flex;align-items:center;gap:22px}
+.navlinks a{font-size:12px;color:var(--muted);font-weight:650;letter-spacing:.04em}
+.navlinks a:hover,.navlinks a.active{color:var(--cyan)}
+.nav-cta{border:1px solid #2b627c;border-radius:8px;padding:8px 13px;color:var(--cyan)!important}
+.menu{display:none;background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:7px 11px;border-radius:8px}
+.hero{padding:76px 0 56px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:50px;align-items:center}
+.terminal-label{font:11px Consolas,monospace;color:var(--green);letter-spacing:.09em}
+.terminal-label:before{content:"> ";color:var(--cyan)}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.08;letter-spacing:-.045em;margin:14px 0 15px}
+h1 span{color:var(--cyan)}
+.role{font-size:17px;color:#c2d2e4;font-weight:650;line-height:1.5;max-width:700px}
+.hero-copy{max-width:720px;color:var(--muted);font-size:15px;margin-top:17px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border-radius:9px;font-weight:750;font-size:13px;border:1px solid #286987;background:linear-gradient(135deg,#1b7998,#17607d);color:white;box-shadow:0 8px 22px #0c617c33}
+.btn:hover{color:white;filter:brightness(1.1)}
+.btn.ghost{background:var(--panel);border-color:var(--line);color:var(--text);box-shadow:none}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:25px;color:var(--dim);font:11px Consolas,monospace}
+.hero-meta span:before{content:"▹";color:var(--cyan);margin-right:7px}
+.profile-card{background:linear-gradient(160deg,#122941,#0b192a);border:1px solid #28445e;border-radius:19px;padding:15px;box-shadow:var(--shadow);position:relative}
+.profile-card:before{content:"";position:absolute;inset:8px;border:1px solid #29465f;border-radius:13px;pointer-events:none}
+.profile-head{display:flex;justify-content:space-between;align-items:center;padding:4px 5px 12px;color:var(--dim);font:10px Consolas,monospace}
+.profile-photo{display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:center 22%;border-radius:11px;filter:saturate(.86)}
+.profile-foot{display:flex;justify-content:space-between;gap:10px;padding:12px 5px 3px;font:10px Consolas,monospace;color:var(--muted)}
+.profile-foot strong{color:var(--green);font-weight:500}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 32px}
+.metric{background:linear-gradient(145deg,var(--panel),#0b1929);border:1px solid var(--line);padding:17px 18px;border-radius:12px;min-height:95px}
+.metric b{display:block;color:var(--cyan);font:700 25px/1.2 Consolas,monospace}
+.metric span{display:block;color:var(--muted);font-size:11px;margin-top:8px}
+section{padding:58px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:25px}
+.kicker{font:11px Consolas,monospace;color:var(--green);letter-spacing:.1em;text-transform:uppercase}
+h2{font-size:30px;line-height:1.2;letter-spacing:-.025em;margin:6px 0 0}
+.section-note{max-width:500px;color:var(--dim);font-size:12px;text-align:right}
+.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.panel{background:linear-gradient(150deg,var(--panel),#0a1828);border:1px solid var(--line);border-radius:var(--radius);padding:23px}
+.panel h3{font-size:16px;margin:0 0 10px}
+.panel p{color:var(--muted);margin:0 0 10px;font-size:13px}
+.focus-list{display:grid;gap:10px}
+.focus-item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #1b3046}
+.focus-item:last-child{border:0}
+.iconbox{width:31px;height:31px;flex:0 0 31px;border-radius:8px;background:#12324a;border:1px solid #24536c;color:var(--cyan);display:grid;place-items:center;font:13px Consolas,monospace}
+.focus-item b{display:block;font-size:12px;color:var(--text)}
+.focus-item small{display:block;color:var(--muted);font-size:11px;line-height:1.5}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.skill-card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:19px;position:relative;overflow:hidden}
+.skill-card:after{content:"";position:absolute;right:-32px;top:-32px;width:85px;height:85px;border:1px solid #21415b;border-radius:50%}
+.skill-top{display:flex;align-items:center;gap:10px;margin-bottom:11px}
+.skill-top .iconbox{width:35px;height:35px;flex-basis:35px}
+.skill-card h3{font-size:14px;margin:0}
+.skill-card p{color:var(--muted);font-size:11px;margin:0 0 13px;min-height:48px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:10px/1.3 Consolas,monospace;color:#c4d8ea;background:#12263c;border:1px solid #223d57;padding:5px 7px;border-radius:5px}
+.experience-wrap{display:grid;grid-template-columns:220px 1fr;gap:22px}
+.experience-side{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:18px;height:max-content}
+.experience-side .period{color:var(--green);font:11px Consolas,monospace}
+.experience-side h3{font-size:15px;margin:10px 0 4px}
+.experience-side p{font-size:11px;color:var(--muted);margin:0}
+.experience-content{display:grid;gap:13px}
+.exp-block{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:18px 20px}
+.exp-block h3{font-size:14px;margin:0 0 9px;color:var(--cyan)}
+.exp-block ul{padding-left:18px;margin:0;color:var(--muted);font-size:12px}
+.exp-block li{margin:0 0 7px}
+.exp-block li:last-child{margin-bottom:0}
+.project-card{display:grid;grid-template-columns:1fr .78fr;gap:24px;background:linear-gradient(135deg,#112b43,#0b1929);border:1px solid #2b526b;border-radius:17px;padding:26px}
+.project-card h3{font-size:21px;margin:6px 0 10px}
+.project-card p{color:var(--muted);font-size:13px}
+.project-points{padding-left:18px;color:var(--muted);font-size:12px}
+.project-points li{margin-bottom:7px}
+.arch{background:#091522;border:1px solid #27435c;border-radius:12px;padding:17px;font:11px Consolas,monospace;color:#b8d2e7;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.arch .node{border:1px solid #31536e;border-radius:7px;padding:9px;text-align:center;background:#10243a}
+.arch .arrow{text-align:center;color:var(--cyan);font-size:15px;line-height:1}
+.arch .node.accent{border-color:#277b8c;color:#8eeaff;background:#0e2a3b}
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tool{padding:14px;border:1px solid var(--line);border-radius:10px;background:#0d1b2c}
+.tool b{display:block;font-size:12px;color:var(--text)}
+.tool span{font-size:10px;color:var(--muted)}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.credential{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.credential h3{font-size:14px;margin:0 0 5px}
+.credential p{font-size:11px;color:var(--muted);margin:0}
+.cert-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.cert{background:#102238;border:1px solid #28435c;border-radius:9px;padding:12px}
+.cert b{display:block;font-size:12px}
+.cert span{font-size:10px;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact-link{display:flex;align-items:center;gap:12px;padding:15px;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text)}
+.contact-link .iconbox{width:36px;height:36px;flex-basis:36px}
+.contact-link small{display:block;color:var(--dim);font-size:10px}
+.contact-link b{font-size:12px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:25px 0 35px;color:var(--dim);font:10px Consolas,monospace}
+footer .shell{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:980px){.navlinks{gap:12px}.navlinks a{font-size:11px}.skill-grid{grid-template-columns:repeat(2,1fr)}.tool-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){.topbar .shell span:last-child{display:none}.nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#081321;padding:16px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hero{grid-template-columns:1fr;padding:48px 0 35px;gap:25px}.profile-card{max-width:300px}.metrics{grid-template-columns:repeat(2,1fr)}.intro-grid,.experience-wrap,.project-card,.education-grid,.contact-grid{grid-template-columns:1fr}.experience-wrap{gap:12px}.experience-side{display:grid;grid-template-columns:1fr 1fr;align-items:center}.section-head{display:block}.section-note{text-align:left;margin-top:8px}.skill-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.skill-grid{grid-template-columns:1fr}.cert-list{grid-template-columns:1fr}.metric{padding:14px}.metric b{font-size:22px}h2{font-size:26px}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="shell"><span>ARIFUL-IT / PROFESSIONAL PROFILE</span><span class="live">AVAILABLE FOR PROFESSIONAL CONNECTIONS</span><span>LOCATION: DHAKA, BD</span></div></div>
+<header><div class="shell nav">
+<a class="brand" href="#home"><span class="brand-mark">AI</span><span>MD. ARIFUL ISLAM</span></a>
+<button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+<nav class="navlinks" id="navlinks">
+<a href="#overview">OVERVIEW</a><a href="#skills">TECHNICAL SKILLS</a><a href="#experience">EXPERIENCE</a><a href="#project">PROJECT</a><a href="#credentials">CREDENTIALS</a><a href="#contact" class="nav-cta">CONTACT</a>
+</nav></div></header>
+<main class="shell">
+<div class="hero" id="home">
+<div>
+<div class="terminal-label">IT OPERATIONS / SERVICE DELIVERY / INFRASTRUCTURE</div>
+<h1>Keeping enterprise IT<br><span>reliable, secure & efficient.</span></h1>
+<div class="role">Md. Ariful Islam — IT Operations Specialist</div>
+<p class="hero-copy">8+ years of enterprise IT experience spanning end-user support, IT service management, Microsoft platforms, identity and endpoint administration, network operations, security coordination, IT asset lifecycle management and operational improvement.</p>
+<div class="hero-actions"><a class="btn" href="Md-Ariful-Islam-CV.pdf" download>↓ Download Professional CV</a><a class="btn ghost" href="#contact">Connect with me ↗</a></div>
+<div class="hero-meta"><span>Senior Executive – IT Operations</span><span>Deloitte Bangladesh</span><span>Dhaka, Bangladesh</span></div>
+</div>
+<div class="profile-card"><div class="profile-head"><span>PROFILE / 001</span><span>PHOTO.JPG</span></div><img class="profile-photo" src="assets/profile.jpg" alt="Professional portrait of Md. Ariful Islam"><div class="profile-foot"><span>IT OPERATIONS PROFESSIONAL</span><strong>● ACTIVE</strong></div></div>
+</div>
+<div class="metrics">
+<div class="metric"><b>8+ yrs</b><span>Enterprise IT operations experience</span></div>
+<div class="metric"><b>300+</b><span>Users supported in corporate environment</span></div>
+<div class="metric"><b>~1,000</b><span>Assets covered by asset-management project</span></div>
+<div class="metric"><b>L1 / L2</b><span>End-user and service desk support</span></div>
+</div>
+
+<section id="overview">
+<div class="section-head"><div><div class="kicker">01 / Professional overview</div><h2>IT operations across the full service lifecycle</h2></div><div class="section-note">Combining hands-on troubleshooting, platform administration, service governance and practical automation.</div></div>
+<div class="intro-grid">
+<div class="panel"><h3>Professional Summary</h3><p>Currently working as Senior Executive – IT Operations at Deloitte Bangladesh, supporting enterprise technology services in a multinational corporate environment. My work covers user support and service delivery, identity and access administration, Microsoft 365 and endpoint services, network troubleshooting, IT security and compliance support, backup coordination, and IT asset lifecycle processes.</p><p>I work with cross-functional and central technical teams to investigate issues, coordinate escalations, maintain service continuity and document operational procedures. Alongside day-to-day IT operations, I build and improve practical solutions, prepare management reports, and use structured data and automation to make support activities more consistent and efficient.</p></div>
+<div class="panel"><h3>Primary Areas of Responsibility</h3><div class="focus-list">
+<div class="focus-item"><span class="iconbox">01</span><div><b>End-user service delivery</b><small>Onsite and remote L1/L2 support, issue diagnosis, ticket handling and user guidance.</small></div></div>
+<div class="focus-item"><span class="iconbox">02</span><div><b>Systems & identity operations</b><small>Windows, Active Directory, Entra ID, Microsoft 365 and endpoint administration.</small></div></div>
+<div class="focus-item"><span class="iconbox">03</span><div><b>Infrastructure & security support</b><small>Network troubleshooting, endpoint security, compliance and backup coordination.</small></div></div>
+<div class="focus-item"><span class="iconbox">04</span><div><b>IT process & asset governance</b><small>ServiceNow, IT asset lifecycle, reporting, SOPs and vendor coordination.</small></div></div>
+</div></div>
+</div></section>
+
+<section id="skills">
+<div class="section-head"><div><div class="kicker">02 / Technical capability map</div><h2>Technical skills & platforms</h2></div><div class="section-note">A more detailed view of the technologies and operational domains used across enterprise IT support and infrastructure.</div></div>
+<div class="skill-grid">
+<div class="skill-card"><div class="skill-top"><span class="iconbox">OS</span><h3>Windows & Server Administration</h3></div><p>Enterprise Windows environment support, server administration activities and troubleshooting.</p><div class="tags"><span class="tag">Windows 10/11</span><span class="tag">Windows Server</span><span class="tag">Server 2019</span><span class="tag">Group Policy</span><span class="tag">OS Troubleshooting</span><span class="tag">Patch Support</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">ID</span><h3>Identity & Access Management</h3></div><p>User lifecycle, access provisioning and identity administration across on-premises and cloud identity services.</p><div class="tags"><span class="tag">Active Directory</span><span class="tag">Microsoft Entra ID</span><span class="tag">User Provisioning</span><span class="tag">Deprovisioning</span><span class="tag">Groups & Permissions</span><span class="tag">MFA</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">M365</span><h3>Microsoft 365 & Azure</h3></div><p>Productivity platform support and practical hands-on exposure to Azure services and cloud operations.</p><div class="tags"><span class="tag">Microsoft 365</span><span class="tag">Exchange Online</span><span class="tag">Outlook</span><span class="tag">Teams</span><span class="tag">OneDrive</span><span class="tag">SharePoint</span><span class="tag">Azure</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">EPM</span><h3>Endpoint & Device Management</h3></div><p>Endpoint setup, configuration, deployment, management and troubleshooting across corporate devices.</p><div class="tags"><span class="tag">Microsoft Intune</span><span class="tag">SCCM</span><span class="tag">Windows Autopilot</span><span class="tag">Device Enrollment</span><span class="tag">Mobile Devices</span><span class="tag">Endpoint Configuration</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">NET</span><h3>Network & Connectivity</h3></div><p>Enterprise network troubleshooting and support for wired, wireless and remote-access services.</p><div class="tags"><span class="tag">LAN / WAN</span><span class="tag">TCP/IP</span><span class="tag">VLAN</span><span class="tag">VPN / F5</span><span class="tag">Wi-Fi</span><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">Routing</span><span class="tag">Switching</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">ITSM</span><h3>IT Service Management</h3></div><p>Structured service desk processes, ticket ownership, request fulfilment and service-level follow-up.</p><div class="tags"><span class="tag">ServiceNow</span><span class="tag">Incident</span><span class="tag">Service Request</span><span class="tag">Change</span><span class="tag">Access Request</span><span class="tag">SLA</span><span class="tag">Escalation</span><span class="tag">Knowledge Base</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">SEC</span><h3>Security & Compliance Operations</h3></div><p>Operational security controls, endpoint protection, vulnerability follow-up and audit support.</p><div class="tags"><span class="tag">CrowdStrike</span><span class="tag">Netskope</span><span class="tag">Symantec</span><span class="tag">BitLocker</span><span class="tag">MFA</span><span class="tag">Least Privilege</span><span class="tag">Patch Management</span><span class="tag">Vulnerability Remediation</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">DR</span><h3>Backup, Recovery & Remote Support</h3></div><p>Backup operation monitoring, restoration coordination, recovery procedures and remote user support.</p><div class="tags"><span class="tag">Commvault</span><span class="tag">Druva</span><span class="tag">Restore Testing</span><span class="tag">Recovery Procedures</span><span class="tag">Citrix</span><span class="tag">LogMeIn Rescue</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">AST</span><h3>IT Asset & Vendor Management</h3></div><p>Asset lifecycle administration from deployment and inventory to recovery, warranty and sanitization.</p><div class="tags"><span class="tag">Asset Inventory</span><span class="tag">Allocation</span><span class="tag">Warranty Tracking</span><span class="tag">License Tracking</span><span class="tag">Vendor Records</span><span class="tag">Blancco</span></div></div>
+<div class="skill-card"><div class="skill-top"><span class="iconbox">OPS</span><h3>Reporting, Documentation & Improvement</h3></div><p>Operational reporting, technical documentation, process improvement and productivity automation.</p><div class="tags"><span class="tag">Advanced Excel</span><span class="tag">PowerPoint</span><span class="tag">Data Analysis</span><span class="tag">SOPs</span><span class="tag">UAT</span><span class="tag">Workflow Automation</span><span class="tag">Microsoft Copilot</span></div></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="section-head"><div><div class="kicker">03 / Career history</div><h2>Professional experience</h2></div><div class="section-note">Enterprise IT operations, service delivery and infrastructure support.</div></div>
+<div class="experience-wrap">
+<aside class="experience-side"><div class="period">FEB 2018 — PRESENT</div><h3>Senior Executive<br>IT Operations</h3><p>Deloitte Bangladesh<br>Dhaka, Bangladesh</p><p style="margin-top:14px;color:var(--green)">8+ years of service</p></aside>
+<div class="experience-content">
+<div class="exp-block"><h3>01 / Service Desk & Technical Support</h3><ul>
+<li>Provide onsite and remote Level 1 and Level 2 technical support for 300+ users in a corporate environment, resolving hardware, software, Windows OS, peripheral and business application issues.</li>
+<li>Investigate incidents through structured troubleshooting, identify root causes where possible, apply fixes or workarounds, and escalate complex issues to specialist or central teams.</li>
+<li>Support user onboarding, role changes and offboarding by coordinating device readiness, account access, application requirements and equipment recovery.</li>
+<li>Provide user guidance for business applications, endpoint usage, connectivity and common technical issues while maintaining a customer-focused support approach.</li>
+</ul></div>
+<div class="exp-block"><h3>02 / ITSM, ServiceNow & SLA Management</h3><ul>
+<li>Work with ServiceNow to manage incidents, service requests, access requests and change-related activities through the service lifecycle.</li>
+<li>Maintain accurate ticket categorization, work notes, status updates, resolution details and escalation information to support traceability and service quality.</li>
+<li>Monitor assigned requests and incident progress against agreed service levels; coordinate with relevant resolver groups to drive timely resolution.</li>
+<li>Contribute to operational knowledge by documenting repeatable fixes, user instructions, standard operating procedures and troubleshooting references.</li>
+</ul></div>
+<div class="exp-block"><h3>03 / Systems, Identity & Microsoft Platform Administration</h3><ul>
+<li>Perform user and access administration across Active Directory and Microsoft Entra ID, including account creation and updates, group membership, permissions and policy-related administration.</li>
+<li>Support Microsoft 365 services and user productivity applications, including Outlook, Exchange Online, Microsoft Teams, OneDrive and SharePoint.</li>
+<li>Support Windows Server and Windows client environments, investigating OS, authentication, profile, application and configuration-related issues.</li>
+<li>Apply practical hands-on Azure experience in cloud platform and operations-related work, while coordinating privileged or specialist activities with the responsible teams where required.</li>
+</ul></div>
+<div class="exp-block"><h3>04 / Endpoint, Network & Infrastructure Support</h3><ul>
+<li>Use Microsoft Intune, SCCM and Windows Autopilot for endpoint configuration, enrollment, deployment, device management and troubleshooting.</li>
+<li>Troubleshoot LAN/WAN connectivity, TCP/IP, VLAN, VPN (F5), Wi-Fi, DNS and DHCP issues affecting users and business services.</li>
+<li>Support network infrastructure including routers, switches, wireless access points and firewall-related connectivity checks in coordination with infrastructure teams.</li>
+<li>Provide remote troubleshooting and user support using Citrix and LogMeIn Rescue where appropriate.</li>
+</ul></div>
+<div class="exp-block"><h3>05 / Security, Risk & Compliance Support</h3><ul>
+<li>Support endpoint security and protection operations using enterprise tools including CrowdStrike, Netskope and Symantec.</li>
+<li>Assist with MFA, least-privilege access, BitLocker, patch management and endpoint security controls as part of daily IT operations.</li>
+<li>Coordinate vulnerability remediation follow-up and security incident support with relevant teams, helping track technical actions and closure status.</li>
+<li>Participate in IT compliance checks and audit activities by maintaining records, gathering evidence and supporting remediation of identified gaps.</li>
+</ul></div>
+<div class="exp-block"><h3>06 / Backup, IT Assets & Operational Governance</h3><ul>
+<li>Monitor backup operations and coordinate with central teams on backup status, restoration testing and recovery procedures using Commvault and/or Druva environments.</li>
+<li>Manage IT asset lifecycle processes including allocation, deployment, inventory updates, employee asset surrender, warranty tracking, license records and vendor coordination.</li>
+<li>Support secure device retirement and sanitization processes, including Blancco-based workflows where applicable.</li>
+<li>Prepare operational reports, inventory analysis and management presentations using Excel and PowerPoint; support UAT, upgrades, deployments and post-implementation validation.</li>
+<li>Maintain SOPs, knowledge articles, troubleshooting guides, configuration records, incident logs and audit documentation; use approved AI productivity tools with appropriate confidentiality and human review.</li>
+</ul></div>
+</div></div>
+</section>
+
+<section id="project">
+<div class="section-head"><div><div class="kicker">04 / Selected implementation</div><h2>Featured IT project</h2></div><div class="section-note">A practical internal application built to improve IT asset visibility and lifecycle control.</div></div>
+<div class="project-card">
+<div><div class="kicker">IT ASSET MANAGEMENT / WEB APPLICATION</div><h3>IT Asset Management Web Application</h3><p>Designed and deployed an internal web application to centralize IT asset records and employee-related asset workflows, supporting 300+ employees and approximately 1,000 assets.</p>
+<ul class="project-points">
+<li>Asset registration, allocation, return/surrender and maintenance tracking.</li>
+<li>Vendor and invoice records, employee joining/exit tracking and bulk import capabilities.</li>
+<li>Role-based access structure for Super Admin, Admin and Asset Executive.</li>
+<li>Email notifications and Excel-based reporting for operational visibility.</li>
+<li>Deployed on an Ubuntu server with HTTPS, office-network-only access and automated backup/restore procedures.</li>
+</ul></div>
+<div class="arch"><div class="node">IT USERS / ASSET EXECUTIVES</div><div class="arrow">↓</div><div class="node accent">ASSET MANAGEMENT WEB APPLICATION</div><div class="arrow">↓</div><div class="node">ROLE-BASED ACCESS CONTROL</div><div class="arrow">↓</div><div class="node">ASSET RECORDS · EMPLOYEE LIFECYCLE · REPORTS</div><div class="arrow">↓</div><div class="node">UBUNTU SERVER · HTTPS · OFFICE NETWORK</div><div class="arrow">↓</div><div class="node">AUTOMATED BACKUP / RESTORE</div></div>
+</div></section>
+
+<section id="tools">
+<div class="section-head"><div><div class="kicker">05 / Technology stack</div><h2>Tools & enterprise platforms</h2></div><div class="section-note">Platforms and tools referenced in my operational experience and technical environment.</div></div>
+<div class="tool-grid">
+<div class="tool"><b>ServiceNow</b><span>ITSM · Asset workflows</span></div><div class="tool"><b>Active Directory</b><span>Identity · Group Policy</span></div><div class="tool"><b>Microsoft Entra ID</b><span>Cloud identity · Access</span></div><div class="tool"><b>Microsoft Intune</b><span>Endpoint management</span></div>
+<div class="tool"><b>SCCM / Autopilot</b><span>Deployment · Configuration</span></div><div class="tool"><b>Microsoft 365</b><span>Exchange · Teams · SharePoint</span></div><div class="tool"><b>Microsoft Azure</b><span>Hands-on cloud experience</span></div><div class="tool"><b>F5 VPN</b><span>Remote access support</span></div>
+<div class="tool"><b>CrowdStrike</b><span>Endpoint protection</span></div><div class="tool"><b>Netskope / Symantec</b><span>Security operations</span></div><div class="tool"><b>Commvault / Druva</b><span>Backup · Recovery</span></div><div class="tool"><b>Citrix / LogMeIn Rescue</b><span>Remote support</span></div>
+<div class="tool"><b>Blancco</b><span>Secure device sanitization</span></div><div class="tool"><b>Excel</b><span>Reporting · Analysis</span></div><div class="tool"><b>PowerPoint</b><span>Management presentations</span></div><div class="tool"><b>Ubuntu Server</b><span>Project deployment environment</span></div>
+</div></section>
+
+<section id="credentials">
+<div class="section-head"><div><div class="kicker">06 / Education & professional development</div><h2>Credentials</h2></div></div>
+<div class="education-grid">
+<div class="credential"><h3>B.Sc. in Computer Science & Engineering</h3><p>Sonargaon University, Dhaka · 2023</p></div>
+<div class="credential"><h3>Diploma in Electrical Engineering</h3><p>Rumdo Institute of Modern Technology · 2018</p></div>
+</div>
+<div style="height:14px"></div>
+<div class="cert-list">
+<div class="cert"><b>CompTIA A+</b><span>Earned certification</span></div>
+<div class="cert"><b>CCNA</b><span>Cisco Certified Network Associate</span></div>
+<div class="cert"><b>MTCNA</b><span>MikroTik Certified Network Associate</span></div>
+<div class="cert"><b>ITIL 4 Foundation</b><span>Completed</span></div>
+</div>
+<div class="panel" style="margin-top:14px"><h3>Additional Training</h3><p>Windows Server 2019 Administration · ServiceNow Hardware Asset Management · IT Help Desk Support · Cisco Network Security · CompTIA A+ preparation coursework.</p><h3 style="margin-top:15px">Professional Strengths</h3><p>Analytical troubleshooting · Customer-focused service delivery · Stakeholder and vendor coordination · Problem-solving · Technical documentation · Reporting and data handling · Team collaboration · Confidentiality · Prioritization and time management.</p><h3 style="margin-top:15px">Languages</h3><p>Bangla (Native) · English · Hindi (Conversational)</p></div>
+</section>
+
+<section id="contact">
+<div class="section-head"><div><div class="kicker">07 / Contact</div><h2>Let's connect professionally</h2></div><div class="section-note">For IT operations, IT infrastructure, IT support and systems administration opportunities.</div></div>
+<div class="contact-grid">
+<a class="contact-link" href="mailto:arifulislam.ex@gmail.com"><span class="iconbox">@</span><span><small>EMAIL</small><b>arifulislam.ex@gmail.com</b></span></a>
+<a class="contact-link" href="tel:+8801796227725"><span class="iconbox">TEL</span><span><small>PHONE</small><b>+8801796227725</b></span></a>
+<a class="contact-link" href="https://www.linkedin.com/in/rooobin/" target="_blank" rel="noopener"><span class="iconbox">in</span><span><small>LINKEDIN</small><b>linkedin.com/in/rooobin</b></span></a>
+<a class="contact-link" href="Md-Ariful-Islam-CV.pdf" download><span class="iconbox">CV</span><span><small>DOCUMENT</small><b>Download professional CV</b></span></a>
+</div>
+</section>
+</main>
+<footer><div class="shell"><span>© <span id="year"></span> MD. ARIFUL ISLAM / IT OPERATIONS PORTFOLIO</span><span>BUILT WITH HTML · CSS · JAVASCRIPT</span><span>DHaka, BANGLADESH</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const sections=[...document.querySelectorAll('main section')];
+const links=[...document.querySelectorAll('.navlinks a')];
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));}
+ }),{rootMargin:'-25% 0px -65% 0px'});
+ sections.forEach(section=>observer.observe(section));
+}
+</script>
+</body></html>
